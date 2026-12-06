@@ -43,6 +43,11 @@
             <artifactId>aws-cdk-lib</artifactId>
             <version>${cdk.version}</version>
         </dependency>
+        <dependency>
+            <groupId>software.amazon.awscdk</groupId>
+            <artifactId>bedrock-alpha</artifactId>
+            <version>[2.277.0-alpha.0,3.0.0)</version>
+        </dependency>
 
         <dependency>
             <groupId>software.constructs</groupId>
